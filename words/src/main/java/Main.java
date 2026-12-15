@@ -8,7 +8,7 @@ import java.io.OutputStream;
 import java.net.InetSocketAddress;
 import java.sql.*;
 import java.util.NoSuchElementException;
-
+//random comment
 public class Main {
     public static void main(String[] args) throws Exception {
         Class.forName("org.postgresql.Driver");
